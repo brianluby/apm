@@ -1,0 +1,20 @@
+name: karpathy-coding
+version: 1.0.0
+description: "Karpathy-inspired coding discipline — harness-agnostic. Pre-flight verification, surgical edits, goal-driven execution. Works with any LLM agent: Hermes, Claude Code, Codex, OpenCode, Gemini CLI."
+author: Adapted from Andrej Karpathy's coding discipline by the Hermes community
+license: MIT
+# Harness-agnostic: deploy to all agent platforms
+targets:
+  - claude
+  - copilot
+  - cursor
+  - windsurf
+  - gemini
+  - opencode
+  - codex
+
+dependencies:
+  apm: []
+  mcp: []
+includes: auto
+scripts: {}
